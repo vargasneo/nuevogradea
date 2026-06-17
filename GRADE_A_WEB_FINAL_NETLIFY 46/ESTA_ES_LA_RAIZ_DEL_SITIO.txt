@@ -1,0 +1,5 @@
+Si ves este archivo junto a index.html, estás dentro de la raíz correcta del sitio.
+
+Para Netlify con GitHub:
+- Si este archivo está en la raíz del repo: Publish directory = .
+- Si este archivo está dentro de una carpeta: Publish directory = nombre de esa carpeta.
